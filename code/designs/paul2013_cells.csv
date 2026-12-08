@@ -1,0 +1,11 @@
+cell_id,c,kind,family,true_logit,fitted,source
+M1,0,1,curvature + crossing interaction,-2 + X1 + 0.2 X1^2 + Z - 2 Z X1,y ~ X1,"Paul, Pennell & Lemeshow (2013) Stat Med 32:67-80, Table I, p. 70"
+M2,1,1,omitted binary + interaction,2 + X1 + Z + 0.5 Z X1,y ~ X1,"Paul et al. (2013), Table I, p. 70"
+M3,2,1,omitted binary + interaction,X1 + Z + 0.5 Z X1,y ~ X1,"Paul et al. (2013), Table I, p. 70"
+M4,3,1,curvature,X1 + 0.2 X1^2,y ~ X1,"Paul et al. (2013), Table I, p. 70"
+M5,4,1,curvature + omitted normal,X1 + 0.2 X1^2 + X2,y ~ X1,"Paul et al. (2013), Table I, p. 70"
+M6,5,1,curvature (rare event),-3 - X1 - 0.2 X1^2,y ~ X1,"Paul et al. (2013), Table I, p. 70"
+N1,6,0,null,-2 + X1,y ~ X1,"ours (45_CONFIRM_PLAN.md sec. 3): model 1 without its omitted terms"
+N2,7,0,null,2 + X1,y ~ X1,"ours (45 sec. 3): model 2 without its omitted terms"
+N3,8,0,null,X1,y ~ X1,"ours (45 sec. 3): models 3-5 without their omitted terms"
+N4,9,0,null,-3 - X1,y ~ X1,"ours (45 sec. 3): model 6 without its omitted term"

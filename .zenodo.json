@@ -1,0 +1,23 @@
+{
+  "title": "Reproduction materials: A classical score test for goodness of fit in binary logistic regression, with a version for repeated covariate patterns",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Ebrahim, Ebrahim Khaled",
+      "orcid": "0009-0006-7839-8778"
+    }
+  ],
+  "description": "Code and results for the paper 'A classical score test for goodness of fit in binary logistic regression, with a version for repeated covariate patterns'. The archive contains stand-alone R functions for the FQ score test and its version for repeated covariate patterns (FQ-R), the scripts that simulated the data and ran every test on five published simulation designs and five clinical data sets, the summary tables behind every table and figure of the paper and its supplementary material, and one file per simulation run with the p-values of all tests on every simulated data set. The README maps each table and figure to its script and result file and lists run times and seeds.",
+  "keywords": [
+    "goodness of fit",
+    "logistic regression",
+    "score test",
+    "covariate patterns",
+    "Hosmer-Lemeshow test",
+    "parametric bootstrap",
+    "simulation study",
+    "reproducibility"
+  ],
+  "version": "1.0.0"
+}

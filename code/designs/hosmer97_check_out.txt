@@ -1,0 +1,54 @@
+hosmer97_check.R run 2026-11-30 22:24:55 | R R version 4.4.1 (2024-06-14 ucrt) 
+
+== 1. Anchors reproduced ==
+Q  J=0.01  b = (-1.1376, 1.2566, 0.0347)  max anchor error 1.1e-16
+Q  J=0.05  b = (-1.9630, 0.9815, 0.2181)  max anchor error 1.1e-16
+Q  J=0.10  b = (-2.3366, 0.8569, 0.3011)  max anchor error 1.1e-16
+Q  J=0.20  b = (-2.7420, 0.7218, 0.3912)  max anchor error 1.1e-16
+Q  J=0.40  b = (-3.2324, 0.5583, 0.5002)  max anchor error 1.1e-16
+I  I=0.1   b = (-1.7918, 0.1352, 0.2695, 0.0898)  max anchor error 5.6e-17
+I  I=0.3   b = (-1.7918, 0.1352, 0.6931, 0.2310)  max anchor error 5.6e-17
+I  I=0.5   b = (-1.7918, 0.1352, 1.1168, 0.3723)  max anchor error 5.6e-17
+I  I=0.7   b = (-1.7918, 0.1352, 1.7918, 0.5973)  max anchor error 5.6e-17
+PASS: worst anchor error 1.1e-16 < 1e-8
+Linear model through pi(-1.5)=.05, pi(3)=.95 gives pi(-3) = 0.0073 (HH02 p. 2730 says 0.007)
+
+== 2. Against printed coefficients (3-decimal rounding: tolerance 6e-4) ==
+Canary (2015) values are from the library digest, which drops minus signs; compared in absolute value.
+Liu et al. 2024, Setting 1 (b0, b1)              ours (-1.9630, 0.9815) printed (-1.963, 0.982) -> match
+Canary et al. 2015, setting 4 (W=.05)            ours (-1.9630, 0.9815, 0.2181) printed (1.963, 0.982, 0.218) -> match
+Canary et al. 2015, setting 5 (W=.4)             ours (-3.2324, 0.5583, 0.5002) printed (3.232, 0.558, 0.500) -> match
+Canary et al. 2015, setting 8 (stronger inter.)  ours (-1.7918, 0.1352, 1.1168, 0.3723) printed (1.792, 0.135, 1.117, 0.372) -> match
+Canary et al. 2015, setting 7 (weaker inter.)    ours (-1.7918, 0.1352, 0.2695, 0.0898) printed (1.792, 0.135, 0.027, 0.090) -> MISMATCH in position 3 (diff 0.2425)
+Liu et al. 2024, Setting 3 (b0, b1, b2)          ours (-1.7918, 0.1352, 1.1168) printed (-1.972, 0.135, 1.117) -> MISMATCH in position 1 (diff 0.1802)
+
+== 3. Complementary log-log: sign of a2 ==
+Sanity, probit target, (a1, a2) free: a1 = 0.124, a2 = 0.124 (Stukel: .165, .165); rms 1.26e-03
+cloglog target, (a1, a2) free:       a1 = 0.421, a2 = -0.094; rms 1.60e-03
+cloglog target, a = (.62, -.037): rms 4.718e-03
+cloglog target, a = (.62,  0   ): rms 5.553e-03
+cloglog target, a = (.62, +.037): rms 7.168e-03
+Note: the free probit fit depends on the criterion, so it need not return Stukel's .165 exactly;
+ the question here is only the SIGN of a2, which is checked under three criteria:
+  rms_prob   loss(-.037) = 2.226e-05  loss(+.037) = 5.138e-05  -> -.037 better; free fit a2 = -0.094
+  max_prob   loss(-.037) = 1.069e-02  loss(+.037) = 1.223e-02  -> -.037 better; free fit a2 = -0.093
+  rms_logit  loss(-.037) = 1.906e-03  loss(+.037) = 7.241e-02  -> -.037 better; free fit a2 = -0.037
+Reasoning: a1 shapes the upper tail (eta >= 0) and a2 the lower tail. The cloglog upper tail
+ is short (1 - F = exp(-e^t)), hence a1 > 0. Its lower tail F ~ e^t is exponential like the
+ logistic, so a2 is near 0; its sign is whichever value fits better above.
+VERDICT: the better-fitting sign is -0.037 (as in Hosmer et al. 1997 Table V and Stukel 1988) 
+On the design (eta = 0.8x, x in [-3,3]) the two signs differ by at most 0.0160 in probability.
+
+== 4. Null cells, n = 100, 2,000 data sets: mean of sample quantiles of the true pi ==
+Published (H97 Table III, expected values for n = 100): pi(1), Q1, Q2, Q3, pi(n)
+N1_U6    simulated 0.009 0.092 0.495 0.907 0.991 | published 0.009 0.087 0.500 0.913 0.991 | mean event rate 0.498
+N5_N1.5  simulated 0.053 0.311 0.500 0.689 0.947 | published 0.057 0.304 0.500 0.696 0.943 | mean event rate 0.500
+N6_chi4  simulated 0.009 0.026 0.063 0.200 0.971 | published 0.009 0.025 0.062 0.202 0.965 | mean event rate 0.170
+Population quartiles for reference: U(-6,6) Q1 = plogis(-2.4) = 0.083 (HH02 Table II prints .083);
+  N(0, sd 1.5) Q1 = 0.308; chi2(4) median = 0.062. Differences of <= .007 from Table III are
+  of the size expected from the sample-quantile definition (not stated in the papers).
+If 1.5 were the VARIANCE, Q1 of pi would be 0.342 (published .304), so 1.5 is the sd.
+
+Wrote hosmer97_cells.csv with 28 cells
+Wrote hosmer97_fingerprints.csv with 56 rows
+PASS: reproducible, and every fitted formula fits at n = 500

@@ -1,0 +1,5 @@
+P5 main paul | 24000 data sets in 2400 chunks | 2400 to do | 12 workers | 2026-12-03 00:33:20
+wall 443.3 min | failed chunks 0 | 2026-12-03 07:56:36
+rows on disk: 24000 of 24000 | fail = 1: 0
+Error: unexpected '}' in "}"
+Execution halted

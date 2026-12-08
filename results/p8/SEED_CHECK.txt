@@ -1,0 +1,13 @@
+P8 set sizes: {'P8 Part L data': 4800, 'P8 Part L refits': 4800, 'P8 Part K data': 24000, 'P8 Part K refits': 24000}
+stored or planned sets checked against: 55
+
+Collisions of each P8 set:
+  P8 Part L data: none
+  P8 Part L refits: none
+  P8 Part K data: none
+  P8 Part K refits: none
+
+RESULT: no collision
+largest P8 seed 2100806500 (R limit 2147483647): ok
+Part L data 23602001-25226200; refits 2073602001-2075226200
+Part K data 20500001-20806500; refits 2100500001-2100806500

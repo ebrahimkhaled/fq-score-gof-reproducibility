@@ -1,0 +1,10 @@
+Warning messages:
+1: package 'aplore3' was built under R version 4.4.3 
+2: package 'mlbench' was built under R version 4.4.3 
+lowbwt    n=189 p=11 r=0.063 OFF df=49 | FQ 0.72 FQ-R 0.72 | PROJs 0.373 HL 0.1842 lC 0.284 Stukel 0.7588 XF 0.06106 | 4 s
+icu       excluded: separation / no convergence
+chdage    n=100 p=1 r=0.900 ON df=1 | FQ 0.7981 FQ-R 0.952 | PROJs 1 HL 0.9661 lC 0.9717 Stukel 0.9413 XF 0.9969 | 1 s
+glow500   n=500 p=10 r=0.000 OFF df=47 | FQ 0.1797 FQ-R 0.1797 | PROJs 0.406 HL 0.6396 lC 0.2933 Stukel 0.08119 XF 1 | 10 s
+myopia    excluded: separation / no convergence
+burn1000  n=1000 p=6 r=0.016 OFF df=17 | FQ 2.843e-05 FQ-R 2.843e-05 | PROJs 0.006 HL 0.6253 lC 0.0008145 Stukel 0.002209 XF 0.4978 | 58 s
+nhanes    n=4915 p=17 r=0.000 OFF df=132 | FQ 2.377e-08 FQ-R 2.377e-08 | PROJs 0.001 HL 0.9256 lC 4.575e-24 Stukel 0.4644 XF 1 | 7584 s

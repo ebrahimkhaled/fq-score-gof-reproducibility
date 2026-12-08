@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+title: "Reproduction materials: A classical score test for goodness of fit in binary logistic regression, with a version for repeated covariate patterns"
+type: software
+authors:
+  - family-names: Ebrahim
+    given-names: Ebrahim Khaled
+    orcid: "https://orcid.org/0009-0006-7839-8778"
+version: 1.0.0
+date-released: "2026-12-08"
+license: MIT
+keywords:
+  - goodness of fit
+  - logistic regression
+  - score test
+  - covariate patterns
+  - Hosmer-Lemeshow test
+  - parametric bootstrap
+  - simulation study
+  - reproducibility

@@ -1,0 +1,4 @@
+Hosmer fingerprints reproduced: 56 of 56
+P2 main | 48000 data sets in 4800 chunks | 4800 to do | 20 workers | Hosmer reps 500 | 2026-12-01 09:03:46
+wall 211.1 min | failed chunks 0 | 2026-12-01 12:34:52
+rows on disk: 48000 of 48000

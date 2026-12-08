@@ -1,0 +1,14 @@
+"set","term","z"
+"lowbwt","age x ftv_Two..etc.",-3.10177750777062
+"lowbwt","ptl_One x ftv_Two..etc.",-2.22050310803972
+"lowbwt","race_Black x ui",1.51907024150029
+"chdage","age^2",0.255780850067021
+"glow500","priorfrac x age",-2.26307693874781
+"glow500","height x smoke",2.23137254427525
+"glow500","momfrac x armassist",-2.16924955136697
+"burn1000","age x inh_inj",-3.95642451270356
+"burn1000","tbsa^2",-3.1179956505657
+"burn1000","race x tbsa",-2.60043964198194
+"nhanes","age x sysbp",-7.56991871661059
+"nhanes","age^2",-6.0203968214736
+"nhanes","age x dbp",-4.01247689836713

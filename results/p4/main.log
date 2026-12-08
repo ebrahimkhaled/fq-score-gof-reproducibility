@@ -1,0 +1,4 @@
+Canary fingerprints reproduced: 46 of 46
+P4 main | 62400 data sets in 6240 chunks | 582 to do | 20 workers | 2026-12-02 11:20:26
+wall 201.2 min | failed chunks 0 | 2026-12-02 14:41:38
+rows on disk: 62400 of 62400

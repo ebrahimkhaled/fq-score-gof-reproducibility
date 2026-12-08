@@ -1,0 +1,31 @@
+r_share by part: Liu max 0.0 | Kuss by m: {'1': {'min': 0.0, 'max': 0.0}, '10': {'min': 1.0, 'max': 1.0}, '2': {'min': 1.0, 'max': 1.0}, '5': {'min': 1.0, 'max': 1.0}}
+
+(1) ON-branch combination, Kuss (OFF branch unchanged):
+  min-p (RA-FQ-n)      level 0.0494 (worst 0.070) | power 0.3033 | minus RA-FQ-n +0.0000 (0.0000) | minus PROJ* +0.1151 (0.0035) | smallest size +0.0280 (0.0043)
+  Cauchy               level 0.0503 (worst 0.068) | power 0.3059 | minus RA-FQ-n +0.0026 (0.0012) | minus PROJ* +0.1177 (0.0035) | smallest size +0.0328 (0.0043)
+  Bonferroni           level 0.0474 (worst 0.068) | power 0.2996 | minus RA-FQ-n -0.0037 (0.0006) | minus PROJ* +0.1113 (0.0035) | smallest size +0.0240 (0.0043)
+  Farrington Z alone   level 0.0521 (worst 0.066) | power 0.2727 | minus RA-FQ-n -0.0307 (0.0027) | minus PROJ* +0.0844 (0.0039) | smallest size +0.0420 (0.0049)
+  FQ alone             level 0.0515 (worst 0.066) | power 0.1867 | minus RA-FQ-n -0.1167 (0.0031) | minus PROJ* -0.0016 (0.0029) | smallest size -0.0208 (0.0039)
+
+(2) n/df threshold k of the OFF branch:
+  k = 0: Liu chi2 share 1.00 | level 0.0450 (worst 0.065) | power 0.7869 | minus RA-FQ-n +0.0000 (0.0000) | minus PROJ* +0.0328 (0.0025) | smallest size +0.0513 (0.0054)
+           Kuss       | level 0.0494 (worst 0.070) | power 0.3033 | minus RA-FQ-n +0.0000 (0.0000) | minus PROJ* +0.1151 (0.0035) | smallest size +0.0280 (0.0043)
+  k = 5: Liu chi2 share 1.00 | level 0.0450 (worst 0.065) | power 0.7869 | minus RA-FQ-n +0.0000 (0.0000) | minus PROJ* +0.0328 (0.0025) | smallest size +0.0513 (0.0054)
+           Kuss       | level 0.0494 (worst 0.070) | power 0.3033 | minus RA-FQ-n +0.0000 (0.0000) | minus PROJ* +0.1151 (0.0035) | smallest size +0.0280 (0.0043)
+  k = 8: Liu chi2 share 1.00 | level 0.0450 (worst 0.065) | power 0.7869 | minus RA-FQ-n +0.0000 (0.0000) | minus PROJ* +0.0328 (0.0025) | smallest size +0.0513 (0.0054)
+           Kuss       | level 0.0494 (worst 0.070) | power 0.3033 | minus RA-FQ-n +0.0000 (0.0000) | minus PROJ* +0.1151 (0.0035) | smallest size +0.0280 (0.0043)
+  k = 10: Liu chi2 share 0.92 | level 0.0446 (worst 0.062) | power 0.7855 | minus RA-FQ-n -0.0014 (0.0005) | minus PROJ* +0.0315 (0.0025) | smallest size +0.0472 (0.0053)
+           Kuss       | level 0.0494 (worst 0.070) | power 0.3033 | minus RA-FQ-n +0.0000 (0.0000) | minus PROJ* +0.1151 (0.0035) | smallest size +0.0280 (0.0043)
+  k = 15: Liu chi2 share 0.92 | level 0.0446 (worst 0.062) | power 0.7855 | minus RA-FQ-n -0.0014 (0.0005) | minus PROJ* +0.0315 (0.0025) | smallest size +0.0472 (0.0053)
+           Kuss       | level 0.0494 (worst 0.070) | power 0.3033 | minus RA-FQ-n +0.0000 (0.0000) | minus PROJ* +0.1151 (0.0035) | smallest size +0.0280 (0.0043)
+  k = 20: Liu chi2 share 0.75 | level 0.0423 (worst 0.060) | power 0.7847 | minus RA-FQ-n -0.0022 (0.0006) | minus PROJ* +0.0306 (0.0025) | smallest size +0.0447 (0.0052)
+           Kuss       | level 0.0493 (worst 0.070) | power 0.3033 | minus RA-FQ-n +0.0000 (0.0000) | minus PROJ* +0.1151 (0.0035) | smallest size +0.0280 (0.0043)
+  k = 1e+09: Liu chi2 share 0.00 | level 0.0440 (worst 0.062) | power 0.7861 | minus RA-FQ-n -0.0007 (0.0010) | minus PROJ* +0.0321 (0.0025) | smallest size +0.0488 (0.0053)
+           Kuss       | level 0.0492 (worst 0.070) | power 0.3036 | minus RA-FQ-n +0.0003 (0.0004) | minus PROJ* +0.1153 (0.0035) | smallest size +0.0280 (0.0043)
+
+(3) switch threshold r0:
+  r0 = 0.1: Liu power 0.7869 | Kuss power 0.3033
+  r0 = 0.25: Liu power 0.7869 | Kuss power 0.3033
+  r0 = 0.5: Liu power 0.7869 | Kuss power 0.3033
+  r0 = 0.75: Liu power 0.7869 | Kuss power 0.3033
+  r0 = 0.9: Liu power 0.7869 | Kuss power 0.3033

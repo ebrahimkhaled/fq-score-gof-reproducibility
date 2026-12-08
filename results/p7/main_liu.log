@@ -1,0 +1,4 @@
+frozen gate: 24 weight files match SHA256.txt
+P7 Liu main | 14400 data sets in 1440 chunks | 1440 to do | 12 workers | 2026-12-03 23:16:53
+wall 190.2 min | failed chunks 0 | 2026-12-04 02:27:04
+rows on disk: 14400 of 14400 | rows with fail = 1: 0

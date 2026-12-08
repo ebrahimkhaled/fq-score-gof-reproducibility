@@ -1,0 +1,30 @@
+PART L
+  rows 14400 fail 0 seed range - -
+  branches: {'chi2': 14400}
+  nulls 4800 alts 9600
+  level RA-FQ-n pooled 0.0450 worst 0.0650 cells 12
+  pooled power RA-FQ-n 0.7869
+  RA-FQ-n - p_PROJs: +0.0328 (0.0025) units 48
+  RA-FQ-n - p_PROJ: +0.0572 (0.0028) units 48
+  n=50 RA-FQ-n - PROJ-s: +0.0513 (0.0054) units 16
+  p_RAFQ999 - RA-FQ-n: -0.0007 (0.0010)
+  p_FQ999 - RA-FQ-n: -0.0007 (0.0010)
+  p_FQ - RA-FQ-n: -0.0033 (0.0013)
+  p_LC - RA-FQ-n: -0.0330 (0.0025)
+
+PART K
+  rows 24000 fail 0
+  branches: {'ON': 18000, 'chi2': 6000}
+  nulls 12000 alts 12000
+  level RA-FQ-n pooled 0.0494 worst 0.0700 cells 24
+  pooled power RA-FQ-n 0.3033
+  RA-FQ-n - PROJ: +0.1151 (0.0035) units 24
+  M=100 RA-FQ-n - PROJ: +0.0280 (0.0043) units 12
+  p_rafq999 - RA-FQ-n: +0.0003 (0.0004)
+  p_rafq - RA-FQ-n: -0.0089 (0.0017)
+  p_rag - RA-FQ-n: -0.0127 (0.0020)
+  p_xf - RA-FQ-n: -0.0582 (0.0032)
+  p_mcc - RA-FQ-n: -0.0755 (0.0031)
+  p_fqchi2 - RA-FQ-n: -0.1161 (0.0031)
+  switch ON share by m: {'1': 0.0, '10': 1.0, '2': 1.0, '5': 1.0}
+  m=1 rows: n/df min 16.67

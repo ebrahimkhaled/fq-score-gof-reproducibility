@@ -1,0 +1,230 @@
+rows 62400 | duplicate rows dropped: 0
+excluded rows: {'family not applicable (spec skip)': 1800, 'not generated (n_fail = -1)': 822}
+   bench     cell   n                              excl  count
+plasmode   s10_BM  50 family not applicable (spec skip)    100
+plasmode s10_LINK  50       not generated (n_fail = -1)      2
+plasmode s10_QUAD  50 family not applicable (spec skip)    100
+plasmode  s10_SAT  50 family not applicable (spec skip)    100
+plasmode  s10_THR  50       not generated (n_fail = -1)    100
+plasmode  s10_VSH  50 family not applicable (spec skip)    100
+plasmode   s12_BM  50 family not applicable (spec skip)    100
+plasmode  s12_SAT  50       not generated (n_fail = -1)     32
+plasmode  s13_SAT  50       not generated (n_fail = -1)      9
+plasmode  s13_SAT 100       not generated (n_fail = -1)      3
+plasmode  s13_VSH 100       not generated (n_fail = -1)      1
+plasmode  s14_SAT  50       not generated (n_fail = -1)     15
+plasmode  s15_SAT  50       not generated (n_fail = -1)     23
+plasmode  s16_SAT  50       not generated (n_fail = -1)     59
+plasmode  s16_SAT 100       not generated (n_fail = -1)     30
+plasmode  s16_SAT 500       not generated (n_fail = -1)      7
+plasmode  s16_THR  50       not generated (n_fail = -1)      4
+plasmode  s16_VSH 100       not generated (n_fail = -1)      1
+plasmode  s16_VSH 500       not generated (n_fail = -1)      1
+plasmode   s17_BM  50 family not applicable (spec skip)    100
+plasmode   s17_BM 100 family not applicable (spec skip)    100
+plasmode   s17_BM 500 family not applicable (spec skip)    100
+plasmode  s17_SAT  50       not generated (n_fail = -1)      4
+plasmode  s17_SAT 500       not generated (n_fail = -1)     34
+plasmode   s18_BM  50       not generated (n_fail = -1)     26
+plasmode  s18_SAT 100       not generated (n_fail = -1)     15
+plasmode   s1_SAT  50       not generated (n_fail = -1)      1
+plasmode   s2_SAT  50       not generated (n_fail = -1)      3
+plasmode   s2_SAT 100       not generated (n_fail = -1)      9
+plasmode   s3_SAT 100       not generated (n_fail = -1)     19
+plasmode   s3_SAT 500       not generated (n_fail = -1)     19
+plasmode   s3_THR 100       not generated (n_fail = -1)      4
+plasmode   s3_VSH 500       not generated (n_fail = -1)      4
+plasmode   s4_SAT 500       not generated (n_fail = -1)     36
+plasmode    s5_BM  50 family not applicable (spec skip)    100
+plasmode    s5_BM 100 family not applicable (spec skip)    100
+plasmode   s5_SAT  50       not generated (n_fail = -1)      6
+plasmode   s5_SAT 100       not generated (n_fail = -1)      4
+plasmode    s6_BM  50 family not applicable (spec skip)    100
+plasmode    s6_BM 100 family not applicable (spec skip)    100
+plasmode  s6_LINK  50       not generated (n_fail = -1)     12
+plasmode  s6_LINK 100       not generated (n_fail = -1)     13
+plasmode  s6_NULL 100       not generated (n_fail = -1)      1
+plasmode   s6_SAT  50       not generated (n_fail = -1)     68
+plasmode   s6_SAT 100       not generated (n_fail = -1)     76
+plasmode   s6_THR  50       not generated (n_fail = -1)     23
+plasmode   s6_THR 100       not generated (n_fail = -1)     31
+plasmode   s6_VSH  50       not generated (n_fail = -1)      1
+plasmode   s6_VSH 100       not generated (n_fail = -1)      1
+plasmode    s8_BM  50 family not applicable (spec skip)    100
+plasmode    s8_BM 100 family not applicable (spec skip)    100
+plasmode   s8_SAT  50       not generated (n_fail = -1)     10
+plasmode   s8_SAT 100       not generated (n_fail = -1)      3
+plasmode    s9_BM  50 family not applicable (spec skip)    100
+plasmode  s9_LINK  50       not generated (n_fail = -1)     10
+plasmode  s9_QUAD  50 family not applicable (spec skip)    100
+plasmode   s9_SAT  50 family not applicable (spec skip)    100
+plasmode   s9_SAT 100       not generated (n_fail = -1)      2
+plasmode   s9_THR  50       not generated (n_fail = -1)    100
+plasmode   s9_VSH  50 family not applicable (spec skip)    100
+
+######## CANARY ########  units 33, alternatives 16500, nulls 18000
+level:
+           pooled  max_cell    worst_cell  holds
+FQ          0.050     0.072   C2_null|100   True
+ST          0.051     0.070   C12_null|50   True
+FQS         0.052     0.072  C12_null|500   True
+HB          0.052     0.070   C2_null|100   True
+PROJ        0.054     0.096   C12_null|50  False
+PROJ-s      0.054     0.088   C12_null|50  False
+MK-h        0.051     0.080  C10_null|500   True
+MK-eq       0.051     0.082  C10_null|500   True
+GP-bank     0.052     0.082  C10_null|500   True
+MK-QP       0.050     0.064  C12_null|500   True
+NET         0.042     0.066    C3_null|50   True
+MINP-NF     0.044     0.060  C12_null|500   True
+HL          0.040     0.076   C1_null|500   True
+Stukel      0.066     0.088    C3_null|50  False
+le Cessie   0.055     0.080   C12_null|50   True
+Copas       0.047     0.066  C12_null|500   True
+
+raw power (pooled over units, equal weight):
+           pooled     50    100    500  link: asymmetric long-short tail  link: complementary log-log  link: long tails  link: probit  link: short tails  omitted covariate (chi2(4))  omitted interaction (binary moderator)  omitted interaction (continuous)  omitted interaction (crossing binary moderator; extra binary covariate)  omitted quadratic  omitted quadratic (4 covariates)  pooled without C6
+FQ          0.366  0.161  0.291  0.646                             0.573                        0.267             0.059         0.045              0.009                        0.404                                   0.337                             0.783                                                                    0.381              0.514                             0.657              0.362
+ST          0.248  0.105  0.175  0.464                             0.517                        0.239             0.093         0.053              0.203                        0.031                                   0.292                             0.626                                                                    0.090              0.452                             0.131              0.270
+FQS         0.363  0.141  0.266  0.683                             0.517                        0.239             0.093         0.053              0.203                        0.388                                   0.291                             0.757                                                                    0.364              0.452                             0.640              0.361
+HB          0.363  0.140  0.270  0.680                             0.535                        0.256             0.086         0.050              0.171                        0.373                                   0.312                             0.763                                                                    0.356              0.476                             0.619              0.362
+PROJ        0.316  0.136  0.241  0.571                             0.549                        0.246             0.071         0.053              0.177                        0.055                                   0.207                             0.763                                                                    0.374              0.415                             0.566              0.342
+PROJ-s      0.333  0.147  0.261  0.591                             0.549                        0.246             0.071         0.053              0.177                        0.055                                   0.315                             0.764                                                                    0.371              0.415                             0.648              0.361
+MK-h        0.358  0.143  0.269  0.663                             0.521                        0.220             0.075         0.048              0.163                        0.455                                   0.289                             0.751                                                                    0.331              0.457                             0.630              0.348
+MK-eq       0.357  0.141  0.270  0.661                             0.517                        0.216             0.072         0.047              0.163                        0.467                                   0.285                             0.745                                                                    0.330              0.453                             0.635              0.346
+GP-bank     0.352  0.137  0.268  0.651                             0.499                        0.205             0.072         0.047              0.163                        0.501                                   0.263                             0.721                                                                    0.312              0.443                             0.648              0.337
+MK-QP       0.362  0.149  0.275  0.661                             0.541                        0.240             0.068         0.049              0.139                        0.363                                   0.304                             0.771                                                                    0.371              0.485                             0.649              0.362
+NET         0.340  0.146  0.271  0.604                             0.529                        0.257             0.070         0.045              0.181                        0.038                                   0.309                             0.828                                                                    0.363              0.414                             0.711              0.371
+MINP-NF     0.372  0.156  0.285  0.676                             0.550                        0.254             0.067         0.047              0.149                        0.369                                   0.314                             0.800                                                                    0.367              0.483                             0.694              0.373
+HL          0.176  0.065  0.113  0.351                             0.382                        0.116             0.057         0.050              0.076                        0.050                                   0.194                             0.474                                                                    0.053              0.428                             0.058              0.189
+Stukel      0.270  0.149  0.225  0.436                             0.602                        0.314             0.093         0.059              0.011                        0.065                                   0.323                             0.719                                                                    0.140              0.501                             0.145              0.291
+le Cessie   0.335  0.144  0.265  0.597                             0.549                        0.234             0.083         0.052              0.199                        0.062                                   0.324                             0.763                                                                    0.362              0.400                             0.660              0.363
+Copas       0.213  0.087  0.138  0.413                             0.379                        0.110             0.087         0.065              0.300                        0.048                                   0.358                             0.394                                                                    0.060              0.482                             0.056              0.229
+PROJ* = PROJ-s (PROJ 0.3159, PROJ-s 0.3331)
+
+arm minus PROJ-s (paired SE):
+arm                                                                                  FQ         GP-bank              HB         MINP-NF           MK-QP            MK-h             NET            PROJ          Stukel       le Cessie
+unit                                                                                                                                                                                                                                   
+link: asymmetric long-short tail                                         +0.023 (0.007)  -0.051 (0.007)  -0.015 (0.007)  +0.001 (0.006)  -0.008 (0.006)  -0.028 (0.006)  -0.021 (0.006)  +0.000 (0.000)  +0.053 (0.008)  -0.001 (0.006)
+link: complementary log-log                                              +0.021 (0.009)  -0.041 (0.007)  +0.010 (0.007)  +0.008 (0.007)  -0.006 (0.007)  -0.026 (0.007)  +0.011 (0.006)  +0.000 (0.000)  +0.068 (0.009)  -0.012 (0.006)
+link: long tails                                                         -0.012 (0.006)  +0.001 (0.005)  +0.015 (0.006)  -0.004 (0.005)  -0.003 (0.004)  +0.004 (0.005)  -0.001 (0.004)  +0.000 (0.000)  +0.022 (0.006)  +0.011 (0.005)
+link: probit                                                             -0.009 (0.006)  -0.006 (0.005)  -0.003 (0.006)  -0.006 (0.005)  -0.005 (0.004)  -0.005 (0.005)  -0.009 (0.004)  +0.000 (0.000)  +0.005 (0.006)  -0.001 (0.004)
+link: short tails                                                        -0.167 (0.009)  -0.014 (0.006)  -0.006 (0.008)  -0.027 (0.007)  -0.037 (0.006)  -0.014 (0.006)  +0.005 (0.007)  +0.000 (0.000)  -0.165 (0.009)  +0.022 (0.006)
+n=100                                                                    +0.031 (0.004)  +0.008 (0.004)  +0.009 (0.004)  +0.024 (0.004)  +0.015 (0.004)  +0.008 (0.004)  +0.011 (0.004)  -0.019 (0.002)  -0.036 (0.005)  +0.004 (0.003)
+n=50                                                                     +0.014 (0.004)  -0.010 (0.004)  -0.007 (0.004)  +0.009 (0.004)  +0.002 (0.004)  -0.005 (0.004)  -0.002 (0.004)  -0.012 (0.002)  +0.002 (0.005)  -0.003 (0.003)
+n=500                                                                    +0.055 (0.004)  +0.060 (0.003)  +0.088 (0.004)  +0.085 (0.004)  +0.070 (0.003)  +0.072 (0.003)  +0.013 (0.003)  -0.020 (0.002)  -0.155 (0.005)  +0.005 (0.003)
+omitted covariate (chi2(4))                                              +0.349 (0.009)  +0.447 (0.010)  +0.318 (0.009)  +0.315 (0.009)  +0.308 (0.009)  +0.401 (0.009)  -0.017 (0.006)  +0.000 (0.005)  +0.010 (0.008)  +0.007 (0.004)
+omitted interaction (binary moderator)                                   +0.021 (0.008)  -0.053 (0.008)  -0.003 (0.008)  -0.001 (0.008)  -0.011 (0.007)  -0.027 (0.007)  -0.007 (0.008)  -0.109 (0.009)  +0.007 (0.011)  +0.009 (0.006)
+omitted interaction (continuous)                                         +0.019 (0.007)  -0.043 (0.007)  -0.001 (0.007)  +0.036 (0.008)  +0.007 (0.006)  -0.013 (0.007)  +0.064 (0.008)  -0.001 (0.002)  -0.045 (0.012)  -0.001 (0.005)
+omitted interaction (crossing binary moderator; extra binary covariate)  +0.010 (0.007)  -0.059 (0.008)  -0.015 (0.008)  -0.004 (0.008)  +0.001 (0.006)  -0.039 (0.007)  -0.007 (0.008)  +0.003 (0.002)  -0.231 (0.012)  -0.009 (0.005)
+omitted quadratic                                                        +0.099 (0.009)  +0.028 (0.008)  +0.061 (0.008)  +0.069 (0.008)  +0.070 (0.008)  +0.042 (0.008)  -0.001 (0.007)  +0.000 (0.000)  +0.086 (0.009)  -0.015 (0.006)
+omitted quadratic (4 covariates)                                         +0.009 (0.010)  +0.000 (0.009)  -0.029 (0.010)  +0.046 (0.010)  +0.001 (0.009)  -0.018 (0.009)  +0.063 (0.010)  -0.082 (0.008)  -0.503 (0.013)  +0.012 (0.006)
+pooled                                                                   +0.033 (0.002)  +0.019 (0.002)  +0.030 (0.002)  +0.039 (0.002)  +0.029 (0.002)  +0.025 (0.002)  +0.007 (0.002)  -0.017 (0.001)  -0.063 (0.003)  +0.002 (0.002)
+
+size-adjusted pooled power:
+FQ           0.365
+ST           0.247
+FQS          0.360
+HB           0.361
+PROJ         0.309
+PROJ-s       0.326
+MK-h         0.358
+MK-eq        0.357
+GP-bank      0.348
+MK-QP        0.363
+NET          0.356
+MINP-NF      0.387
+HL           0.193
+Stukel       0.244
+le Cessie    0.327
+Copas        0.217
+
+RULE canary: FQ holds=True | pooled FQ - PROJ-s +0.0330 (SE 0.0024) | n=50 +0.0136 (SE 0.0042) -> WINS=True | arms above FQ by > 2 SE among level-holders: ['MINP-NF'] -> RANKS FIRST=False | size-adjusted FQ 0.365 vs PROJ-s 0.326
+envelope (best level-holding arm per unit, mean): 0.419 | FQ 0.366 | unit winners: {'FQ': 10, 'Copas': 8, 'NET': 5, 'GP-bank': 3, 'le Cessie': 2, 'MK-QP': 2, 'ST': 2, 'HL': 1}
+
+######## PLASMODE ########  units 166, alternatives 15979, nulls 9299
+level:
+           pooled  max_cell                   worst_cell  holds
+FQ          0.058     0.100   heart_disease_cleveland|50  False
+ST          0.053     0.107             BreastCancer|100  False
+FQS         0.059     0.117             BreastCancer|100  False
+HB          0.053     0.093              BreastCancer|50   True
+PROJ        0.064     0.213  heart_disease_cleveland|100  False
+PROJ-s      0.068     0.227  heart_disease_cleveland|100  False
+MK-h        0.050     0.087   heart_disease_cleveland|50   True
+MK-eq       0.050     0.087   heart_disease_cleveland|50   True
+GP-bank     0.054     0.093   heart_disease_cleveland|50   True
+MK-QP       0.052     0.090              BreastCancer|50   True
+NET         0.031     0.067                     profb|50  False
+MINP-NF     0.040     0.080                     profb|50   True
+HL          0.050     0.113  heart_disease_cleveland|100  False
+Stukel      0.074     0.120  heart_disease_cleveland|100  False
+le Cessie   0.062     0.143  heart_disease_cleveland|100  False
+Copas       0.057     0.107   heart_disease_hungarian|50  False
+
+raw power (pooled over units, equal weight):
+           pooled     50    100    500     BM   LINK   QUAD    SAT    THR    VSH  clinical     ML  dep rank 1-3  dep rank > 3  p <= 10 (drop nhanes, credit at n = 500)
+FQ          0.211  0.234  0.183  0.216  0.352  0.225  0.283  0.098  0.159  0.195     0.220  0.193         0.217         0.161                                     0.216
+ST          0.122  0.125  0.108  0.154  0.140  0.150  0.097  0.098  0.133  0.117     0.126  0.114         0.125         0.092                                     0.120
+FQS         0.207  0.223  0.185  0.217  0.328  0.215  0.274  0.106  0.168  0.190     0.217  0.186         0.215         0.160                                     0.211
+HB          0.196  0.213  0.168  0.225  0.311  0.215  0.246  0.104  0.158  0.181     0.203  0.182         0.205         0.146                                     0.199
+PROJ        0.243  0.227  0.256  0.256  0.289  0.253  0.382  0.058  0.181  0.310     0.253  0.224         0.228         0.251                                     0.246
+PROJ-s      0.216  0.224  0.217  0.188  0.361  0.261  0.302  0.048  0.141  0.230     0.217  0.214         0.207         0.195                                     0.222
+MK-h        0.260  0.249  0.243  0.348  0.301  0.228  0.363  0.108  0.256  0.321     0.267  0.247         0.275         0.252                                     0.257
+MK-eq       0.264  0.253  0.248  0.351  0.300  0.225  0.370  0.108  0.266  0.333     0.271  0.252         0.281         0.255                                     0.261
+GP-bank     0.275  0.255  0.277  0.335  0.282  0.203  0.408  0.094  0.297  0.373     0.285  0.255         0.289         0.292                                     0.274
+MK-QP       0.227  0.240  0.203  0.255  0.334  0.229  0.323  0.085  0.179  0.248     0.238  0.205         0.234         0.190                                     0.230
+NET         0.242  0.198  0.237  0.400  0.355  0.135  0.380  0.078  0.233  0.317     0.227  0.269         0.278         0.302                                     0.230
+MINP-NF     0.251  0.231  0.235  0.366  0.363  0.194  0.370  0.097  0.227  0.298     0.248  0.257         0.277         0.271                                     0.244
+HL          0.077  0.063  0.080  0.115  0.085  0.097  0.073  0.062  0.091  0.056     0.082  0.068         0.074         0.071                                     0.075
+Stukel      0.144  0.142  0.133  0.184  0.183  0.183  0.115  0.094  0.151  0.148     0.143  0.145         0.143         0.117                                     0.141
+le Cessie   0.303  0.326  0.309  0.212  0.389  0.265  0.317  0.420  0.156  0.305     0.314  0.283         0.312         0.293                                     0.314
+Copas       0.119  0.128  0.101  0.143  0.129  0.133  0.089  0.151  0.123  0.091     0.122  0.114         0.123         0.089                                     0.116
+PROJ* = PROJ (PROJ 0.2429, PROJ-s 0.2160)
+
+arm minus PROJ (paired SE):
+arm                 FQ         GP-bank              HB         MINP-NF           MK-QP            MK-h             NET          PROJ-s          Stukel       le Cessie
+unit                                                                                                                                                                  
+BM      +0.063 (0.011)  -0.007 (0.009)  +0.022 (0.011)  +0.074 (0.011)  +0.045 (0.010)  +0.012 (0.010)  +0.066 (0.011)  +0.072 (0.008)  -0.106 (0.013)  +0.100 (0.009)
+LINK    -0.027 (0.007)  -0.050 (0.007)  -0.038 (0.008)  -0.059 (0.007)  -0.024 (0.006)  -0.025 (0.007)  -0.118 (0.007)  +0.008 (0.004)  -0.069 (0.009)  +0.013 (0.006)
+QUAD    -0.098 (0.008)  +0.026 (0.008)  -0.136 (0.008)  -0.012 (0.008)  -0.058 (0.007)  -0.018 (0.007)  -0.001 (0.008)  -0.080 (0.006)  -0.267 (0.010)  -0.065 (0.007)
+SAT     +0.040 (0.007)  +0.036 (0.006)  +0.046 (0.007)  +0.039 (0.007)  +0.027 (0.006)  +0.050 (0.007)  +0.020 (0.006)  -0.010 (0.004)  +0.036 (0.007)  +0.362 (0.010)
+THR     -0.022 (0.008)  +0.116 (0.008)  -0.023 (0.009)  +0.046 (0.008)  -0.002 (0.008)  +0.075 (0.008)  +0.052 (0.008)  -0.041 (0.005)  -0.030 (0.009)  -0.025 (0.007)
+VSH     -0.115 (0.008)  +0.063 (0.008)  -0.130 (0.009)  -0.012 (0.008)  -0.063 (0.007)  +0.011 (0.007)  +0.006 (0.008)  -0.080 (0.006)  -0.162 (0.009)  -0.006 (0.008)
+n=100   -0.073 (0.006)  +0.021 (0.005)  -0.088 (0.006)  -0.021 (0.005)  -0.053 (0.005)  -0.014 (0.005)  -0.019 (0.005)  -0.039 (0.004)  -0.123 (0.006)  +0.053 (0.005)
+n=50    +0.007 (0.005)  +0.028 (0.004)  -0.014 (0.005)  +0.004 (0.004)  +0.013 (0.004)  +0.022 (0.004)  -0.029 (0.004)  -0.003 (0.002)  -0.085 (0.005)  +0.099 (0.005)
+n=500   -0.040 (0.010)  +0.079 (0.009)  -0.031 (0.010)  +0.109 (0.010)  -0.001 (0.008)  +0.091 (0.009)  +0.143 (0.010)  -0.069 (0.007)  -0.072 (0.011)  -0.045 (0.008)
+pooled  -0.032 (0.003)  +0.032 (0.003)  -0.047 (0.003)  +0.008 (0.003)  -0.016 (0.003)  +0.017 (0.003)  -0.001 (0.003)  -0.027 (0.002)  -0.099 (0.004)  +0.060 (0.003)
+
+size-adjusted pooled power:
+FQ           0.201
+ST           0.123
+FQS          0.197
+HB           0.198
+PROJ         0.226
+PROJ-s       0.193
+MK-h         0.269
+MK-eq        0.274
+GP-bank      0.279
+MK-QP        0.231
+NET          0.303
+MINP-NF      0.270
+HL           0.077
+Stukel       0.118
+le Cessie    0.283
+Copas        0.125
+
+RULE plasmode: FQ holds=False | pooled FQ - PROJ -0.0320 (SE 0.0034) | n=50 +0.0074 (SE 0.0046) -> WINS=False | arms above FQ by > 2 SE among level-holders: ['MK-h', 'MK-eq', 'GP-bank', 'MK-QP', 'MINP-NF'] -> RANKS FIRST=False | size-adjusted FQ 0.201 vs PROJ 0.226
+envelope (best level-holding arm per unit, mean): 0.31 | FQ 0.211 | unit winners: {'GP-bank': 60, 'MINP-NF': 35, 'HB': 25, 'MK-h': 22, 'MK-QP': 15, 'MK-eq': 9}
+
+P4 VERDICT: PARTIAL {'canary': {'wins': np.True_, 'first': False}, 'plasmode': {'wins': False, 'first': False}}
+
+seconds per data set:
+              t_total  t_proj  t_build
+bench    n                            
+canary   50       5.9     0.0      1.4
+         100      7.5     0.1      2.3
+         500     22.4     6.7     16.8
+plasmode 50       4.9     0.0      1.2
+         100     11.7     0.2      3.3
+         500    104.9    12.4     82.8
