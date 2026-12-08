@@ -1,4 +1,4 @@
-"""Figure 1 of the paper: power on the Liu et al. (2024) designs by n, and on the Kuss (2002) designs by
+"""Figure 2 of the paper: power on the Liu et al. (2024) designs by n, and on the Kuss (2002) designs by
 replication m, from the stored P8 tables (results/p8/P8_L_POWER.csv, P8_K_POWER.csv). Vector PDF."""
 import pandas as pd
 import matplotlib

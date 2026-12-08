@@ -38,7 +38,10 @@ python code/analysis/p5_analyze.py paul    # Paul design      -> results/p5/P5_p
 python code/analysis/p4_analyze.py         # Canary + plasmode -> results/p4/P4_*.csv
 python code/analysis/p6_analyze.py         # mixed replication -> results/p6/P6_H_*.csv
 python code/analysis/p7_analyze.py         # earlier run of the two confirmatory designs
-python code/analysis/fig_power.py          # Figure 1 -> results/figures/fig_power.pdf
+Rscript code/real_data/components_all.R     # all FQ components of burn and NHANES -> results/real_data/components_all.csv
+python code/analysis/fig_components.py     # Figure 1 -> results/figures/fig_components.pdf
+python code/analysis/fig_power.py          # Figure 2 -> results/figures/fig_power.pdf
+python code/analysis/fig_cells.py          # Figure 3 -> results/figures/fig_cells.pdf
 ```
 
 These scripts overwrite the shipped summaries with identical values (checked before release: all 58 summary CSV files and the four post hoc text outputs were reproduced exactly). Delete `results/<run>/rows/` before re-running a simulation script, because the simulation writes its own row files there.
@@ -60,14 +63,14 @@ code/
   common/             functions shared by the run scripts (score statistics, projection test, bootstrap, arms)
   designs/            data generators of the five published designs, their cell tables and seed fingerprints
   simulation/         one script per simulation run (p2 ... p8)
-  analysis/           summaries, post hoc checks, Figure 1, check_key_numbers.py
+  analysis/           summaries, post hoc checks, Figures 1-3, check_key_numbers.py
   real_data/          the five clinical studies
   theory/             effective degrees of freedom of the projection test (analytic map)
 results/
   real_data/          clinical studies: p-values, components, refit of the burn model, timing
   p1 ... p8/          one folder per simulation run (see below)
   theory/             analytic map rows and cell summaries
-  figures/            fig_power.pdf (Figure 1)
+  figures/            fig_components.pdf, fig_power.pdf, fig_cells.pdf (Figures 1-3)
   plasmode/, s3/, p3/ fixed inputs read by the run scripts (plasmode truth, Bayes bank, atom subsample)
   dg2/, dg21/         frozen network weights read by some comparison arms (text files)
 ```
@@ -84,7 +87,7 @@ Run folders are numbered in the order the runs were made.
 | `p5` | Paul et al. (2013) design | Table 4, Table S5 (Paul) |
 | `p6` | Kuss (2002) design with mixed replication (part H) and constant replication (part C) | Section S5 (replication threshold) |
 | `p7` | earlier run of the two confirmatory designs (B = 999, different seeds) | read by the post hoc reference-rule check `hybrid_look.py` |
-| `p8` | confirmatory study: Liu et al. (2024) and Kuss (2002) designs, fresh seeds, B = 999 | Tables 4, S2, S3, S4, S6, Figure 1, Sections 4.2, 4.4, S5, S6 |
+| `p8` | confirmatory study: Liu et al. (2024) and Kuss (2002) designs, fresh seeds, B = 999 | Tables 4, S2, S3, S4, S6, Figures 2-3, Sections 4.2, 4.4, S5, S6 |
 
 Each run folder holds:
 
@@ -116,12 +119,14 @@ Other names in the tables (`G-FIX3`, `MK-h`, `MK-eq`, `MK-QP`, `GP-bank`, `HB`, 
 |---|---|---|
 | Table 1, clinical studies | `code/real_data/real_data.R` | `results/real_data/real_data_results.csv`, `run_all.log` |
 | Section 3.3 components (burn, NHANES) | `real_data.R` | `results/real_data/real_data_top_components.csv` |
+| Figure 1, components of burn and NHANES | `code/real_data/components_all.R`, `code/analysis/fig_components.py` | `results/real_data/components_all.csv`, `results/figures/fig_components.pdf` |
 | Table 2, burn model revision | `code/real_data/real_data_refit.R` | `results/real_data/burn1000_refit.csv`, `burn1000_refit_coefficients.csv`, `burn1000_refit_top_components.csv` |
 | Section 3.4, heart disease study | `real_data.R` | `real_data_results.csv`, `real_data_chdage.csv` |
 | Table 3, designs | `code/designs/*_design.R` | `code/designs/*_cells.csv`, `*_fingerprints.csv` |
 | Section 2.5, effective df of the projection test (about 5, 8, 15 to 18) | `code/theory/t1_liu_hosmer.R`, `code/theory/projection_df.py` | `results/theory/MAP_CELLS.csv`, `results/theory/map_rows/` |
 | Section 4.2, confirmatory study (0.787 vs 0.754, +0.033 (0.0025), n = 50 +0.051; Kuss 0.303 vs 0.188, +0.115 (0.0035), M = 100 +0.028; levels) | `simulation/p8_liu_run.R`, `p8_kuss_run.R`, `analysis/p8_analyze.py`; check with `check_key_numbers.py` and `verify.py` | `results/p8/P8_L_POWER.csv`, `P8_L_LEVEL.csv`, `P8_L_PAIRED.csv`, `P8_K_*` (same names), `P8_ANALYSIS.txt`, `posthoc/verify_out.txt` |
-| Figure 1 | `code/analysis/fig_power.py` | `results/figures/fig_power.pdf` (from `P8_L_POWER.csv`, `P8_K_POWER.csv`) |
+| Figure 2 | `code/analysis/fig_power.py` | `results/figures/fig_power.pdf` (from `P8_L_POWER.csv`, `P8_K_POWER.csv`) |
+| Figure 3, Section 4.2 cell-by-cell counts (29 and 18 of 48; 16 of 24; largest shortfall 0.028) | `code/analysis/fig_cells.py` (prints the counts) | `results/figures/fig_cells.pdf` (from `results/p8/rows_liu_all.csv.gz`, `rows_K_all.csv.gz`) |
 | Section 4.2, FQ alone 0.187, Farrington alone 0.273, gain 0.031 | `analysis/robust_k.R`, `analysis/robust_summary.py` | `results/p8/posthoc/robust_k.csv`, `robust_out.txt` |
 | Section 4.2, always 999 refits (differences 0.0007, -0.0003) | `p8_analyze.py`, `verify.py` | `P8_ANALYSIS.txt` (`RA-FQ-999` rows), `posthoc/verify_out.txt` |
 | Table 4, Liu and Kuss columns | `p8_analyze.py` | `P8_L_POWER.csv`, `P8_L_LEVEL.csv`, `P8_K_POWER.csv`, `P8_K_LEVEL.csv` |
@@ -198,7 +203,7 @@ The code is as run, except for the following edits, which change file locations 
 - Scripts were grouped into `code/common`, `code/designs`, `code/simulation`, `code/analysis`, `code/real_data` and `code/theory`, and every `source()` call and file path was changed to the new location. `tier3_common.R` and `lecessie_algebraic.R` came from an earlier project and are now in `code/common`.
 - The replicate-statistics folders, formerly on a second drive, are now `results/<run>/stats/`.
 - `census0.R` reads the PMLB files from `data/census/pmlb/` under the archive root; `plasmode_build.R` sources it from `code/common`.
-- The real-data scripts write to `results/real_data/`; `fig_power.py` writes to `results/figures/fig_power.pdf`.
+- The real-data scripts write to `results/real_data/`; the three figure scripts write to `results/figures/`.
 - `p4_fqchi2.R` reads `results/p4/stats/` and writes `results/p4/chi2_p4.csv`; `hybrid_look.py` reads that file there and takes the `file` column from the stored rows when it is present.
 - `robust_summary.py`, `verify.py`, `robust_k.R`, `p8_stats_check.R` read `results/p8/rows` and `results/p8/stats`.
 - `p2_analyze.py` points the rows of the earlier study it compares with to `external/` (not shipped).
